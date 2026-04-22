@@ -11,7 +11,7 @@ commons = { path = "../commons" }
 env_logger = "^0.6.0"
 failure = "^0.1.1"
 futures = "^0.1.23"
-hyper = "^0.12.6"
+hyper = "^1.9.0"
 lazy_static = "^1.2.0"
 log = "^0.4.3"
 prometheus = "^0.4.2"
@@ -22,4 +22,4 @@ openapiv3 = "0.1"
 url = "1.7.2"
 
 [dev-dependencies]
-tokio = "^0.1"
+tokio = "^1.52"
