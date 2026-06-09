@@ -14,7 +14,7 @@ serde_json = "^1.0.34"
 
 [dev-dependencies]
 env_logger = "^0.6.0"
-tokio = "^0.1.14"
+tokio = "^1.52.3"
 
 [features]
 test-net = []
